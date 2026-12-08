@@ -6,128 +6,104 @@
     style="border-radius: 50%;"
   />
 
-  <h1>Hi, I'm Leo Lakshman 👋</h1> 
+  <h1>LEO LAKSHMAN</h1>
+  <h3>AI • SOFTWARE • DATA VISUALIZATION</h3>
+
+  <a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=35D0FF&center=true&vCenter=true&width=700&lines=Building+intelligent%2C+human-centered+systems;Turning+complex+data+into+clear+experiences;Exploring+AI%2C+visualization%2C+and+HCI">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=35D0FF&center=true&vCenter=true&width=700&lines=Building+intelligent%2C+human-centered+systems;Turning+complex+data+into+clear+experiences;Exploring+AI%2C+visualization%2C+and+HCI" alt="Animated introduction" />
+  </a>
 
   <p>
-    <b>AI-focused software engineer</b> and <b>research-driven computer scientist</b>
-    building intelligent systems, interactive data experiences, and human-centered
-    tools that turn complex information into meaningful insights.
+    <a href="https://github.com/LeoLakshman?tab=repositories"><img src="https://img.shields.io/badge/🚀_Explore_Projects-111827?style=for-the-badge&logo=github&logoColor=35D0FF" alt="Explore projects" /></a>
+    <a href="https://www.linkedin.com/in/lakshmanp31/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+    <a href="mailto:LeoLakshman@users.noreply.github.com"><img src="https://img.shields.io/badge/Let's_Talk-111827?style=for-the-badge&logo=minutemailer&logoColor=35D0FF" alt="Email" /></a>
   </p>
 
-  <p>
-    I’m currently pursuing an <b>MS in Computer Science at Texas Tech University</b>
-    and am especially interested in <b>machine learning</b>, <b>data visualization</b>,
-    <b>human-computer interaction</b>, and the practical application of AI in
-    real-world products and systems.
-  </p>
+  <p><b>AI-focused software engineer · Research-driven computer scientist · MSCS student at Texas Tech University</b></p>
+  <p>Designing intelligent systems and interactive experiences that make complex information easier to understand and use.</p>
 </div>
 
 ---
 
-## 🚀 Career Focus
+## ◈ About Me
 
-I’m looking to grow in roles such as:
+I’m pursuing an **MS in Computer Science at Texas Tech University** and exploring the space where **machine learning, data visualization, human-computer interaction, and software engineering** meet. I like turning ideas and research questions into practical, approachable tools.
 
-* AI Engineer
-* Machine Learning Engineer
-* Software Engineer
-* Data Visualization Engineer
-* Applied AI / Product Engineering
+**Currently exploring:** applied AI/ML · visual analytics · geospatial experiences · HCI · scalable software systems
 
-My work sits at the intersection of:
+## ◈ Selected Builds
 
-* Artificial Intelligence and Applied ML
-* Interactive visualization and data storytelling
-* Human-centered design and HCI
-* Systems thinking and performance-conscious engineering
+| Project | What it is | Links |
+|---|---|---|
+| **SRTN & Round Robin Scheduler** | Interactive CPU scheduling algorithm simulator and visualization. | [Repository](https://github.com/LeoLakshman/SRTN_-_RR) · [SRTN variant](https://github.com/LeoLakshman/SRTN_1) · [Visual OS Scheduler](https://github.com/LeoLakshman/Visual-OS-Scheduler) · [Only SRTN](https://github.com/LeoLakshman/Only-SRTN) |
+| **TTU PhD Around the Globe** | Globe-based visualization of TTU computer science applicant geography. | [Repository](https://github.com/LeoLakshman/TTU-PhD-Around-the-Global-byLeo) · [Alternate version](https://github.com/LeoLakshman/TTU_PhD_Around_The_Globe-byLeo-) |
+| **TTU Around the Globe** | Geographic dashboard concept for exploring student locations and details. | [Repository](https://github.com/LeoLakshman/TTU-Around-the-Global-byLeo-) · [GlobeTTU](https://github.com/LeoLakshman/GlobeTTU) |
+| **AI / Human Text Detection** | Experiments and projects focused on distinguishing AI-generated text from human writing. | [Main project](https://github.com/LeoLakshman/ai_human_detection_project) · [Project copy](https://github.com/LeoLakshman/ai_human_detection_project-main) · [AI/Human Text](https://github.com/LeoLakshman/Ai_Hu_Text_Project) |
+| **Women in Chess Analysis** | Data analysis and visualization project. | [Repository](https://github.com/LeoLakshman/women-in-chess-analysis) · [Live demo](https://anp-exe.github.io/women-in-chess-analysis/) |
+| **CAR OBD Dashboard AI** | AI-focused automotive dashboard project. | [Repository](https://github.com/LeoLakshman/CAR-OBD-Dashboard-AI) · [Live demo](https://navyansh1.github.io/CAR-OBD-Dashboard-AI/) |
+| **Orderflow: .NET + React** | Full-stack order-flow application. | [Repository](https://github.com/LeoLakshman/orderflow-dotnet-react) |
+| **Cloud-Native Microservices + IaC** | Cloud-native services and infrastructure-as-code project. | [Repository](https://github.com/LeoLakshman/cloud-native-microservices-iac) |
+| **Cloud DW + RAG Analytics** | Data-warehouse and retrieval-augmented-generation analytics project. | [Repository](https://github.com/LeoLakshman/cloud-dw-rag-analytics) |
+| **Service Health & Incident Monitor** | Service health monitoring and incident management project. | [Repository](https://github.com/LeoLakshman/service-health-incident-monitor) |
+| **Strata Ops: Travel Disruptions** | Travel disruption operations and data project. | [Repository](https://github.com/LeoLakshman/strata-ops-travel-disruptions) |
+| **TTU Factbook Trends Tester** | Project for exploring and testing trends in TTU Factbook data. | [Repository](https://github.com/LeoLakshman/ttu-factbook-trends-tester) |
+| **Intelligent Human-Computer Interaction** | Explorations in intelligent, human-computer interaction. | [Repository](https://github.com/LeoLakshman/Intelligent-Human-Computer-interaction) |
+| **Job Alerts** | Job-alert project. | [Repository](https://github.com/LeoLakshman/job-alerts) |
+| **Magical Garden** | Interactive web project. | [Repository](https://github.com/LeoLakshman/Magical-Garden) |
 
----
+## ◈ More Repositories
 
-## 🔍 What I Build
+A few more repositories, experiments, and learning resources from my GitHub:
 
-I enjoy creating tools that make data, systems, and intelligent workflows easier to understand and use.
+- [Java Code](https://github.com/LeoLakshman/Java-Code) · [Python Project](https://github.com/LeoLakshman/pythonProject) · [Instagram Bot](https://github.com/LeoLakshman/Insta_bot1)
+- [AOA Homework](https://github.com/LeoLakshman/AOA-homework) · [AOA Testing](https://github.com/LeoLakshman/AOA-testing)
+- [DeveloperFolio](https://github.com/LeoLakshman/developerFolio) · [App Ideas](https://github.com/LeoLakshman/app-ideas) · [Build Your Own X](https://github.com/LeoLakshman/build-your-own-x) · [Developer Roadmap](https://github.com/LeoLakshman/developer-roadmap)
+- [Code of Conduct](https://github.com/LeoLakshman/code-of-conduct) · [Profile repository](https://github.com/LeoLakshman/LeoLakshman-Profile)
 
-* AI and machine learning experiments and classifiers
-* Interactive dashboards and visual analytics experiences
-* Geospatial and data-driven simulation tools
-* Research-oriented engineering prototypes
-* Full-stack experiences for exploring complex information
+> **Browse every repository:** [github.com/LeoLakshman?tab=repositories](https://github.com/LeoLakshman?tab=repositories)
+>
+> Live demo links are included where a project currently publishes a homepage URL. The other project links open their GitHub repositories.
 
----
+## ◈ Tech Stack
 
-## 🧠 Current Focus
+<p>
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=35D0FF" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+</p>
 
-* Advancing my work in AI, ML, and applied data science
-* Building interactive tools that communicate insights clearly
-* Exploring the intersection of HCI, visualization, and intelligent systems
-* Developing a strong foundation in distributed systems, operating systems, and scalable software design
-* Preparing for roles where I can contribute to impactful AI-driven products
+**Areas:** Machine learning · model evaluation · applied data science · full-stack development · interactive dashboards · geospatial analysis · data storytelling · systems design
 
----
-
-## 🌟 Featured Projects
-
-* **[SRTN_-_RR](https://github.com/LeoLakshman/SRTN_-_RR):** A web application that simulates and visualizes the **Shortest Remaining Time Next (SRTN)** and **Round Robin** CPU scheduling algorithms, combining algorithmic reasoning with interactive user experience.
-* **[TTU-PhD-Around-the-Global-byLeo](https://github.com/LeoLakshman/TTU-PhD-Around-the-Global-byLeo):** A 3D globe visualization showing TTU CS PhD applicants by geography, highlighting how large-scale datasets can be translated into intuitive visual stories.
-* **[TTU-Around-the-Global-byLeo-](https://github.com/LeoLakshman/TTU-Around-the-Global-byLeo-):** A geographic dashboard with interactive city selection and deeper student detail pages, demonstrating data-rich web experiences and user-centered design.
-* **[GlobeTTU](https://github.com/LeoLakshman/GlobeTTU):** A globe-based visualization app focused on presenting spatial relationships and data patterns in an engaging, interactive format.
-* **[ai_human_detection_project](https://github.com/LeoLakshman/ai_human_detection_project):** A machine learning project focused on building classifiers to distinguish AI-generated text from human-written content, reflecting my interest in applied AI and model evaluation.
-
----
-
-## 🛠️ Skills
-
-### AI / Machine Learning
-* Python
-* Machine Learning fundamentals
-* Model evaluation and experimentation
-* AI-generated text detection and classification problems
-* Applied data science workflows
-
-### Software Engineering
-* JavaScript
-* HTML / CSS
-* React
-* Full-stack web development
-* Problem solving and systems design
-
-### Data & Visualization
-* Data visualization
-* Interactive dashboards
-* Geographic and exploratory data analysis
-* SQL
-* Turning raw data into understandable narratives
-
-### Tools & Workflow
-* Git
-* GitHub
-* Visual Studio Code
-* Research and prototyping workflows
-
----
-
-## 🎓 Education
-
-* **Master of Science in Computer Science**, Texas Tech University (TTU)
-
----
-
-## 📫 Let’s Connect
-
-* LinkedIn: https://www.linkedin.com/in/lakshmanp31/
-* GitHub: https://github.com/LeoLakshman
-
-I’m actively interested in opportunities where I can contribute to meaningful AI products, data-driven experiences, and software systems that create real value.
-
----
+## ◈ GitHub Signals
 
 <div align="center">
-  <p><b>Open to opportunities in AI, software engineering, and data-driven product development.</b></p>
-  <p>Thank you for visiting my profile — I’d love to connect.</p>
+  <a href="https://github.com/LeoLakshman">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=LeoLakshman&show_icons=true&hide_border=true&bg_color=0B1220&title_color=35D0FF&icon_color=8B5CF6&text_color=E5E7EB" alt="Leo's GitHub stats" />
+  </a>
+  <a href="https://github.com/LeoLakshman?tab=repositories">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeoLakshman&layout=compact&hide_border=true&bg_color=0B1220&title_color=35D0FF&text_color=E5E7EB" alt="Most used languages" />
+  </a>
 </div>
 
+## ◈ Education & Connect
+
+**Master of Science in Computer Science** · Texas Tech University
+
+<p>
+  <a href="https://www.linkedin.com/in/lakshmanp31/"><img src="https://img.shields.io/badge/LinkedIn-lakshmanp31-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile" /></a>
+  <a href="https://github.com/LeoLakshman"><img src="https://img.shields.io/badge/GitHub-LeoLakshman-181717?style=flat-square&logo=github" alt="GitHub profile" /></a>
+  <a href="https://github.com/LeoLakshman?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Projects-35D0FF?style=flat-square&logo=github" alt="Projects" /></a>
+</p>
+
+I’m interested in opportunities across **AI engineering, machine learning, software engineering, data visualization, and applied AI product development**.
+
 ---
 
 <div align="center">
-  <p><i>“I enjoy building things that make complex systems understandable, useful, and impactful.”</i></p>
+  <b>Building the future, one thoughtful system at a time.</b><br />
+  <sub>Thanks for stopping by — let's make complex things clear, useful, and impactful.</sub>
 </div>
