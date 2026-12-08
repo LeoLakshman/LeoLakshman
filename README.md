@@ -35,6 +35,7 @@ I’m pursuing an **MS in Computer Science at Texas Tech University** and explor
 
 | Project | What it is | Links |
 |---|---|---|
+| **SARATHI (Beta)** | Preventive car wellness & local-first OBD-II companion with Gemini AI Car Coach (Flutter + Firebase). | [Live Beta App](https://sarathi4u-app.web.app) · *(Private Repo)* |
 | **Orderflow: .NET 8 + React** | Full-stack enterprise orders & billing platform with EF Core, Redis caching, and React/TS UI. | [Live Portal](https://orderflow-web-z4rr.onrender.com) · [API Swagger](https://orderflow-api-lpzw.onrender.com/swagger) · [Repository](https://github.com/LeoLakshman/orderflow-dotnet-react) |
 | **Cloud-Native Microservices + IaC** | Multi-cloud Terraform (AWS/Azure), FastAPI + Redis + .NET 8 microservices, and 3-stage CI/CD. | [Live Gateway UI](https://ms-gateway-fastapi.onrender.com) · [Swagger Docs](https://ms-gateway-fastapi.onrender.com/docs) · [Repository](https://github.com/LeoLakshman/cloud-native-microservices-iac) |
 | **Cloud DW + RAG Analytics** | Multi-cloud ELT pipeline (S3/ADLS → Snowflake/DuckDB → Tableau) + Streamlit RAG SQL Assistant. | [Live Streamlit App](https://cloud-dw-rag-analytics.onrender.com) · [Repository](https://github.com/LeoLakshman/cloud-dw-rag-analytics) |
