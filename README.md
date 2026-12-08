@@ -31,25 +31,23 @@ I’m pursuing an **MS in Computer Science at Texas Tech University** and explor
 
 **Currently exploring:** applied AI/ML · visual analytics · geospatial experiences · HCI · scalable software systems
 
-## ◈ Selected Builds
+## ◈ Selected Builds & Live Demos
 
 | Project | What it is | Links |
 |---|---|---|
-| **SRTN & Round Robin Scheduler** | Interactive CPU scheduling algorithm simulator and visualization. | [Repository](https://github.com/LeoLakshman/SRTN_-_RR) · [SRTN variant](https://github.com/LeoLakshman/SRTN_1) · [Visual OS Scheduler](https://github.com/LeoLakshman/Visual-OS-Scheduler) · [Only SRTN](https://github.com/LeoLakshman/Only-SRTN) |
-| **TTU PhD Around the Globe** | Globe-based visualization of TTU computer science applicant geography. | [Repository](https://github.com/LeoLakshman/TTU-PhD-Around-the-Global-byLeo) · [Alternate version](https://github.com/LeoLakshman/TTU_PhD_Around_The_Globe-byLeo-) |
-| **TTU Around the Globe** | Geographic dashboard concept for exploring student locations and details. | [Repository](https://github.com/LeoLakshman/TTU-Around-the-Global-byLeo-) · [GlobeTTU](https://github.com/LeoLakshman/GlobeTTU) |
-| **AI / Human Text Detection** | Experiments and projects focused on distinguishing AI-generated text from human writing. | [Main project](https://github.com/LeoLakshman/ai_human_detection_project) · [Project copy](https://github.com/LeoLakshman/ai_human_detection_project-main) · [AI/Human Text](https://github.com/LeoLakshman/Ai_Hu_Text_Project) |
-| **Women in Chess Analysis** | Data analysis and visualization project. | [Repository](https://github.com/LeoLakshman/women-in-chess-analysis) · [Live demo](https://anp-exe.github.io/women-in-chess-analysis/) |
-| **CAR OBD Dashboard AI** | AI-focused automotive dashboard project. | [Repository](https://github.com/LeoLakshman/CAR-OBD-Dashboard-AI) · [Live demo](https://navyansh1.github.io/CAR-OBD-Dashboard-AI/) |
-| **Orderflow: .NET + React** | Full-stack order-flow application. | [Repository](https://github.com/LeoLakshman/orderflow-dotnet-react) |
-| **Cloud-Native Microservices + IaC** | Cloud-native services and infrastructure-as-code project. | [Repository](https://github.com/LeoLakshman/cloud-native-microservices-iac) |
-| **Cloud DW + RAG Analytics** | Data-warehouse and retrieval-augmented-generation analytics project. | [Repository](https://github.com/LeoLakshman/cloud-dw-rag-analytics) |
-| **Service Health & Incident Monitor** | Service health monitoring and incident management project. | [Repository](https://github.com/LeoLakshman/service-health-incident-monitor) |
-| **Strata Ops: Travel Disruptions** | Travel disruption operations and data project. | [Repository](https://github.com/LeoLakshman/strata-ops-travel-disruptions) |
-| **TTU Factbook Trends Tester** | Project for exploring and testing trends in TTU Factbook data. | [Repository](https://github.com/LeoLakshman/ttu-factbook-trends-tester) |
-| **Intelligent Human-Computer Interaction** | Explorations in intelligent, human-computer interaction. | [Repository](https://github.com/LeoLakshman/Intelligent-Human-Computer-interaction) |
-| **Job Alerts** | Job-alert project. | [Repository](https://github.com/LeoLakshman/job-alerts) |
-| **Magical Garden** | Interactive web project. | [Repository](https://github.com/LeoLakshman/Magical-Garden) |
+| **Orderflow: .NET 8 + React** | Full-stack enterprise orders & billing platform with EF Core, Redis caching, and React/TS UI. | [Live Portal](https://orderflow-web-z4rr.onrender.com) · [API Swagger](https://orderflow-api-lpzw.onrender.com/swagger) · [Repository](https://github.com/LeoLakshman/orderflow-dotnet-react) |
+| **Cloud-Native Microservices + IaC** | Multi-cloud Terraform (AWS/Azure), FastAPI + Redis + .NET 8 microservices, and 3-stage CI/CD. | [Live Gateway UI](https://ms-gateway-fastapi.onrender.com) · [Swagger Docs](https://ms-gateway-fastapi.onrender.com/docs) · [Repository](https://github.com/LeoLakshman/cloud-native-microservices-iac) |
+| **Cloud DW + RAG Analytics** | Multi-cloud ELT pipeline (S3/ADLS → Snowflake/DuckDB → Tableau) + Streamlit RAG SQL Assistant. | [Live Streamlit App](https://cloud-dw-rag-analytics.onrender.com) · [Repository](https://github.com/LeoLakshman/cloud-dw-rag-analytics) |
+| **Service Health & Incident Monitor** | Cross-platform Tier 2/3 infra monitoring, Bash JSON checks, and SLA-aware JIRA triage. | [Live Ops Dashboard](https://service-health-incident-monitor-uu8r.onrender.com) · [Repository](https://github.com/LeoLakshman/service-health-incident-monitor) |
+| **Strata Ops: Travel Disruptions** | Real-time U.S. corporate travel disruption intelligence & evidence traceability dashboard. | [Live App](https://strata-ops-travel-disruptions.onrender.com/) · [Repository](https://github.com/LeoLakshman/strata-ops-travel-disruptions) |
+| **TTU Factbook Trends Quality Center** | Exhaustive multi-attribute testing & fault-detection dashboard for TTU FactBook and Trends. | [Live Dashboard](https://ttu-factbook-trends-quality-center.onrender.com) · [Repository](https://github.com/LeoLakshman/ttu-factbook-trends-tester) |
+| **TTU PhD Around the Globe** | Interactive 3D Globe.gl visualization of TTU CS PhD applicant geography. | [Live 3D Globe](https://ttu-phd-globe.onrender.com) · [Repository](https://github.com/LeoLakshman/TTU-PhD-Around-the-Global-byLeo) · [Alternate](https://github.com/LeoLakshman/TTU_PhD_Around_The_Globe-byLeo-) |
+| **SRTN & Round Robin Scheduler** | Interactive OS CPU scheduling algorithm simulator and visualization. | [Live Simulator](https://visual-os-scheduler.onrender.com) · [Visual OS Scheduler](https://github.com/LeoLakshman/Visual-OS-Scheduler) · [SRTN & RR](https://github.com/LeoLakshman/SRTN_-_RR) |
+| **Magical Garden** | Interactive HTML5/CSS3/JS web experience. | [Live Demo](https://magical-garden.onrender.com) · [Repository](https://github.com/LeoLakshman/Magical-Garden) |
+| **Women in Chess Analysis** | Data analysis and visualization project. | [Live Demo](https://anp-exe.github.io/women-in-chess-analysis/) · [Repository](https://github.com/LeoLakshman/women-in-chess-analysis) |
+| **CAR OBD Dashboard AI** | Live OBD-II automotive dashboard for macOS ELM327 Bluetooth scanners. | [Live Demo](https://navyansh1.github.io/CAR-OBD-Dashboard-AI/) · [Repository](https://github.com/LeoLakshman/CAR-OBD-Dashboard-AI) |
+| **AI / Human Text Detection** | Machine and deep learning classifiers for distinguishing AI-generated vs. human text. | [Main project](https://github.com/LeoLakshman/ai_human_detection_project) · [AI/Human Text](https://github.com/LeoLakshman/Ai_Hu_Text_Project) |
+| **Intelligent HCI & Job Alerts** | HCI explorations and automated job-alert workflows. | [Intelligent HCI](https://github.com/LeoLakshman/Intelligent-Human-Computer-interaction) · [Job Alerts](https://github.com/LeoLakshman/job-alerts) |
 
 ## ◈ More Repositories
 
